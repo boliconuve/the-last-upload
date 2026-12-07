@@ -1,0 +1,43 @@
+name: Bug report
+description: Report an issue found while playing The Last Upload.
+title: "[Act] Short description"
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      placeholder: "For example: RC1 / 0.1.0-rc.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: act
+    attributes:
+      label: Act
+      options:
+        - Act I
+        - Act II
+        - Act III
+        - Act IV
+        - Act V
+        - General / menus / saving
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing?
+      description: Include the location, the objective on screen and steps to reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot, video or additional details
+      description: You can also mention resolution, hint settings and whether you started a new game or continued a save.

@@ -1,0 +1,10 @@
+*.zip
+*.exe
+*.dll
+*.pdb
+.DS_Store
+Thumbs.db
+Assets/
+Packages/
+ProjectSettings/
+Library/
